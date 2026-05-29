@@ -1,0 +1,13 @@
+Version: 1.0
+AgroManagement:
+- 2019-04-09:
+    CropCalendar:
+      crop_name: potato
+      variety_name: Potato_701
+      crop_start_date: 2019-04-18
+      crop_start_type: sowing
+      crop_end_date: 2019-10-10
+      crop_end_type: harvest
+      max_duration: 400
+    TimedEvents: null
+    StateEvents: null
